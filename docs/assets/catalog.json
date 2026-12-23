@@ -228,8 +228,8 @@
   "license": "Free to use (see site)",
   "cost": "Free to use",
   "status": "Legacy",
-  "access": "https://www.diva-gis.org/",
-  "docs": "https://www.diva-gis.org/documentation",
+  "access": "https://diva-gis.org/",
+  "docs": "https://diva-gis.org/",
   "caveat": "The site lists version 7.5 from 2012. Prefer QGIS or R for new work.",
   "related": [
    "qgis",
@@ -7956,7 +7956,7 @@
   "cost": "Open source",
   "status": "Active",
   "access": "https://github.com/onthegomap/planetiler",
-  "docs": "https://github.com/onthegomap/planetiler/blob/main/PLANETILER.md",
+  "docs": "https://github.com/onthegomap/planetiler/blob/main/README.md",
   "logo": "github:onthegomap",
   "repo": "https://github.com/onthegomap/planetiler",
   "related": [
@@ -8875,7 +8875,6 @@
   "status": "Active",
   "access": "https://rasdaman.org/",
   "docs": "https://doc.rasdaman.org/",
-  "repo": "https://github.com/rasdaman/rasdaman",
   "related": [
    "open-data-cube",
    "tiledb"
@@ -11112,7 +11111,7 @@
   "cost": "Freemium",
   "status": "Active",
   "access": "https://felt.com/",
-  "docs": "https://learn.felt.com/",
+  "docs": "https://help.felt.com/",
   "related": [
    "tippecanoe",
    "carto"
@@ -12218,8 +12217,8 @@
   "license": "GPL-3.0",
   "cost": "Open source",
   "status": "Active",
-  "access": "https://www.seis.bristol.ac.uk/~iwhm/lisflood-fp/",
-  "docs": "https://www.seis.bristol.ac.uk/~iwhm/lisflood-fp/",
+  "access": "https://www.bristol.ac.uk/geography/research/hydrology/models/lisflood/",
+  "docs": "https://www.bristol.ac.uk/geography/research/hydrology/models/lisflood/",
   "caveat": "The current release is distributed through the University of Bristol and Zenodo. Check the site for the license of the version you use.",
   "related": [
    "hec-ras"
@@ -13286,7 +13285,7 @@
   "status": "Active",
   "access": "https://cran.r-project.org/package=blockCV",
   "docs": "https://cran.r-project.org/package=blockCV",
-  "repo": "https://github.com/rspatial/blockCV",
+  "repo": "https://github.com/rvalavi/blockCV",
   "related": [
    "cast-r",
    "mlr3spatial"
@@ -13758,7 +13757,7 @@
   "cost": "Freemium",
   "status": "Active",
   "access": "https://www.avenza.com/avenza-maps/",
-  "docs": "https://help.avenza.com/",
+  "docs": "https://support.avenzamaps.com/",
   "logo": "none",
   "related": [
    "qfield"
@@ -13841,7 +13840,7 @@
   "status": "Active",
   "access": "https://five.epicollect.net/",
   "docs": "https://docs.epicollect.net/",
-  "repo": "https://github.com/ImperialCollegeLondon/epicollect5-server",
+  "repo": "https://github.com/epicollect5/epicollect5-server",
   "related": [
    "odk",
    "kobotoolbox"
@@ -14198,8 +14197,8 @@
   "license": "Proprietary",
   "cost": "Free to use",
   "status": "Active",
-  "access": "https://www.softwel.com.np/swmaps/",
-  "docs": "https://www.softwel.com.np/swmaps/",
+  "access": "https://aviyaantech.com.np/swmaps/",
+  "docs": "https://aviyaantech.com.np/swmaps/",
   "related": [
    "qfield"
   ],
@@ -14318,10 +14317,10 @@
   "license": "CC0-1.0 (code), CC-BY 4.0 (design)",
   "cost": "Open source",
   "status": "Active",
-  "access": "https://github.com/openstreetmap/openstreetmap-carto",
-  "docs": "https://github.com/openstreetmap/openstreetmap-carto/blob/master/INSTALL.md",
+  "access": "https://github.com/openstreetmap-carto/openstreetmap-carto",
+  "docs": "https://github.com/openstreetmap-carto/openstreetmap-carto/blob/master/INSTALL.md",
   "logo": "none",
-  "repo": "https://github.com/openstreetmap/openstreetmap-carto",
+  "repo": "https://github.com/openstreetmap-carto/openstreetmap-carto",
   "related": [
    "mapnik",
    "osm2pgsql"

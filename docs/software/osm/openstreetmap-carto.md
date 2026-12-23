@@ -20,9 +20,9 @@ tags:
 
 CartoCSS stylesheet and Mapnik toolchain behind the standard map layer on openstreetmap.org.
 
-[:lucide-download: Get the software](https://github.com/openstreetmap/openstreetmap-carto){ .md-button .md-button--primary }
-[:lucide-book-open: Documentation](https://github.com/openstreetmap/openstreetmap-carto/blob/master/INSTALL.md){ .md-button }
-[:lucide-code: Source code](https://github.com/openstreetmap/openstreetmap-carto){ .md-button }
+[:lucide-download: Get the software](https://github.com/openstreetmap-carto/openstreetmap-carto){ .md-button .md-button--primary }
+[:lucide-book-open: Documentation](https://github.com/openstreetmap-carto/openstreetmap-carto/blob/master/INSTALL.md){ .md-button }
+[:lucide-code: Source code](https://github.com/openstreetmap-carto/openstreetmap-carto){ .md-button }
 
 ## At a glance
 
@@ -41,6 +41,6 @@ CartoCSS stylesheet and Mapnik toolchain behind the standard map layer on openst
 - [Mapnik](../servers-tiles/mapnik.md)
 - [osm2pgsql](../osm/osm2pgsql.md)
 
-<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "OpenStreetMap Carto", "description": "CartoCSS stylesheet and Mapnik toolchain behind the standard map layer on openstreetmap.org.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/osm/openstreetmap-carto/", "applicationCategory": "OpenStreetMap tools", "operatingSystem": "Linux, macOS, Windows", "programmingLanguage": ["SQL"], "author": {"@type": "Organization", "name": "OpenStreetMap community"}, "keywords": ["Linux", "macOS", "Windows", "Command line", "SQL", "Open source", "Active", "Creative Commons", "OpenStreetMap", "Cartography", "Styling"], "license": "CC0-1.0 (code), CC-BY 4.0 (design)", "sameAs": "https://github.com/openstreetmap/openstreetmap-carto/blob/master/INSTALL.md", "downloadUrl": "https://github.com/openstreetmap/openstreetmap-carto", "codeRepository": "https://github.com/openstreetmap/openstreetmap-carto"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "OpenStreetMap Carto", "description": "CartoCSS stylesheet and Mapnik toolchain behind the standard map layer on openstreetmap.org.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/osm/openstreetmap-carto/", "applicationCategory": "OpenStreetMap tools", "operatingSystem": "Linux, macOS, Windows", "programmingLanguage": ["SQL"], "author": {"@type": "Organization", "name": "OpenStreetMap community"}, "keywords": ["Linux", "macOS", "Windows", "Command line", "SQL", "Open source", "Active", "Creative Commons", "OpenStreetMap", "Cartography", "Styling"], "license": "CC0-1.0 (code), CC-BY 4.0 (design)", "sameAs": "https://github.com/openstreetmap-carto/openstreetmap-carto/blob/master/INSTALL.md", "downloadUrl": "https://github.com/openstreetmap-carto/openstreetmap-carto", "codeRepository": "https://github.com/openstreetmap-carto/openstreetmap-carto"}</script>
 
 [:lucide-arrow-left: Back to OpenStreetMap tools](index.md){ .md-button }

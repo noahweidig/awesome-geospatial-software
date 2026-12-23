@@ -22,7 +22,7 @@ R package for spatial and environmental blocking of training and test data to av
 
 [:lucide-download: Get the software](https://cran.r-project.org/package=blockCV){ .md-button .md-button--primary }
 [:lucide-book-open: Documentation](https://cran.r-project.org/package=blockCV){ .md-button }
-[:lucide-code: Source code](https://github.com/rspatial/blockCV){ .md-button }
+[:lucide-code: Source code](https://github.com/rvalavi/blockCV){ .md-button }
 
 ## At a glance
 
@@ -41,6 +41,6 @@ R package for spatial and environmental blocking of training and test data to av
 - [CAST](../geoai/cast-r.md)
 - [mlr3spatial](../geoai/mlr3spatial.md)
 
-<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "blockCV", "description": "R package for spatial and environmental blocking of training and test data to avoid optimistic accuracy estimates from spatial autocorrelation.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/geoai/blockcv/", "applicationCategory": "GeoAI & machine learning", "operatingSystem": "Windows, macOS, Linux", "programmingLanguage": ["R"], "author": {"@type": "Organization", "name": "Roozbeh Valavi"}, "keywords": ["Windows", "macOS", "Linux", "Library", "R", "Open source", "Active", "GPL", "Machine learning", "Spatial statistics", "Species distribution"], "license": "GPL-3.0-or-later", "sameAs": "https://cran.r-project.org/package=blockCV", "downloadUrl": "https://cran.r-project.org/package=blockCV", "codeRepository": "https://github.com/rspatial/blockCV"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "blockCV", "description": "R package for spatial and environmental blocking of training and test data to avoid optimistic accuracy estimates from spatial autocorrelation.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/geoai/blockcv/", "applicationCategory": "GeoAI & machine learning", "operatingSystem": "Windows, macOS, Linux", "programmingLanguage": ["R"], "author": {"@type": "Organization", "name": "Roozbeh Valavi"}, "keywords": ["Windows", "macOS", "Linux", "Library", "R", "Open source", "Active", "GPL", "Machine learning", "Spatial statistics", "Species distribution"], "license": "GPL-3.0-or-later", "sameAs": "https://cran.r-project.org/package=blockCV", "downloadUrl": "https://cran.r-project.org/package=blockCV", "codeRepository": "https://github.com/rvalavi/blockCV"}</script>
 
 [:lucide-arrow-left: Back to GeoAI & machine learning](index.md){ .md-button }

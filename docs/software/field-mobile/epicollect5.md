@@ -24,7 +24,7 @@ Free mobile and web data collection platform from Imperial College London for bu
 
 [:lucide-download: Get the software](https://five.epicollect.net/){ .md-button .md-button--primary }
 [:lucide-book-open: Documentation](https://docs.epicollect.net/){ .md-button }
-[:lucide-code: Source code](https://github.com/ImperialCollegeLondon/epicollect5-server){ .md-button }
+[:lucide-code: Source code](https://github.com/epicollect5/epicollect5-server){ .md-button }
 
 ## At a glance
 
@@ -43,6 +43,6 @@ Free mobile and web data collection platform from Imperial College London for bu
 - [ODK](../field-mobile/odk.md)
 - [KoboToolbox](../field-mobile/kobotoolbox.md)
 
-<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "Epicollect5", "description": "Free mobile and web data collection platform from Imperial College London for building forms with GPS fields and viewing maps.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/field-mobile/epicollect5/", "applicationCategory": "Field collection & mobile", "operatingSystem": "Android, iOS, Web browser", "programmingLanguage": ["PHP", "JavaScript"], "author": {"@type": "Organization", "name": "Imperial College London"}, "keywords": ["Android", "iOS", "Web browser", "Mobile app", "Web app", "PHP", "JavaScript", "Free to use", "Active", "Apache-2.0", "Field collection", "Mobile", "Public health"], "license": "Apache-2.0", "sameAs": "https://docs.epicollect.net/", "downloadUrl": "https://five.epicollect.net/", "image": "https://noahweidig.github.io/awesome-geospatial-software/assets/logos/epicollect5.png", "codeRepository": "https://github.com/ImperialCollegeLondon/epicollect5-server"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "Epicollect5", "description": "Free mobile and web data collection platform from Imperial College London for building forms with GPS fields and viewing maps.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/field-mobile/epicollect5/", "applicationCategory": "Field collection & mobile", "operatingSystem": "Android, iOS, Web browser", "programmingLanguage": ["PHP", "JavaScript"], "author": {"@type": "Organization", "name": "Imperial College London"}, "keywords": ["Android", "iOS", "Web browser", "Mobile app", "Web app", "PHP", "JavaScript", "Free to use", "Active", "Apache-2.0", "Field collection", "Mobile", "Public health"], "license": "Apache-2.0", "sameAs": "https://docs.epicollect.net/", "downloadUrl": "https://five.epicollect.net/", "image": "https://noahweidig.github.io/awesome-geospatial-software/assets/logos/epicollect5.png", "codeRepository": "https://github.com/epicollect5/epicollect5-server"}</script>
 
 [:lucide-arrow-left: Back to Field collection & mobile](index.md){ .md-button }

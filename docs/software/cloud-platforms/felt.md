@@ -21,7 +21,7 @@ tags:
 Browser-based collaborative mapping tool for uploading data, styling layers, drawing and sharing maps.
 
 [:lucide-download: Get the software](https://felt.com/){ .md-button .md-button--primary }
-[:lucide-book-open: Documentation](https://learn.felt.com/){ .md-button }
+[:lucide-book-open: Documentation](https://help.felt.com/){ .md-button }
 
 ## At a glance
 
@@ -40,6 +40,6 @@ Browser-based collaborative mapping tool for uploading data, styling layers, dra
 - [tippecanoe](../servers-tiles/tippecanoe.md)
 - [CARTO](../cloud-platforms/carto.md)
 
-<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "Felt", "description": "Browser-based collaborative mapping tool for uploading data, styling layers, drawing and sharing maps.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/cloud-platforms/felt/", "applicationCategory": "Cloud platforms & location APIs", "operatingSystem": "Cloud service, Web browser", "programmingLanguage": ["JavaScript"], "author": {"@type": "Organization", "name": "Felt"}, "keywords": ["Cloud service", "Web browser", "Web app", "API", "JavaScript", "Freemium", "Active", "Proprietary", "Web mapping", "Cartography", "Visualization"], "license": "Proprietary", "sameAs": "https://learn.felt.com/", "downloadUrl": "https://felt.com/", "image": "https://noahweidig.github.io/awesome-geospatial-software/assets/logos/felt.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "Felt", "description": "Browser-based collaborative mapping tool for uploading data, styling layers, drawing and sharing maps.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/cloud-platforms/felt/", "applicationCategory": "Cloud platforms & location APIs", "operatingSystem": "Cloud service, Web browser", "programmingLanguage": ["JavaScript"], "author": {"@type": "Organization", "name": "Felt"}, "keywords": ["Cloud service", "Web browser", "Web app", "API", "JavaScript", "Freemium", "Active", "Proprietary", "Web mapping", "Cartography", "Visualization"], "license": "Proprietary", "sameAs": "https://help.felt.com/", "downloadUrl": "https://felt.com/", "image": "https://noahweidig.github.io/awesome-geospatial-software/assets/logos/felt.png"}</script>
 
 [:lucide-arrow-left: Back to Cloud platforms & location APIs](index.md){ .md-button }

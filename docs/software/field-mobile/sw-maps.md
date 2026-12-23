@@ -19,8 +19,8 @@ tags:
 
 Free Android and iOS app for GIS data collection and navigation with external GNSS receivers over Bluetooth.
 
-[:lucide-download: Get the software](https://www.softwel.com.np/swmaps/){ .md-button .md-button--primary }
-[:lucide-book-open: Documentation](https://www.softwel.com.np/swmaps/){ .md-button }
+[:lucide-download: Get the software](https://aviyaantech.com.np/swmaps/){ .md-button .md-button--primary }
+[:lucide-book-open: Documentation](https://aviyaantech.com.np/swmaps/){ .md-button }
 
 ## At a glance
 
@@ -38,6 +38,6 @@ Free Android and iOS app for GIS data collection and navigation with external GN
 
 - [QField](../field-mobile/qfield.md)
 
-<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "SW Maps", "description": "Free Android and iOS app for GIS data collection and navigation with external GNSS receivers over Bluetooth.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/field-mobile/sw-maps/", "applicationCategory": "Field collection & mobile", "operatingSystem": "Android, iOS", "programmingLanguage": ["Vendor-specific"], "author": {"@type": "Organization", "name": "Softwel"}, "keywords": ["Android", "iOS", "Mobile app", "Vendor-specific", "Free to use", "Active", "Proprietary", "Field collection", "GNSS", "Mobile"], "license": "Proprietary", "sameAs": "https://www.softwel.com.np/swmaps/", "downloadUrl": "https://www.softwel.com.np/swmaps/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "SW Maps", "description": "Free Android and iOS app for GIS data collection and navigation with external GNSS receivers over Bluetooth.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/field-mobile/sw-maps/", "applicationCategory": "Field collection & mobile", "operatingSystem": "Android, iOS", "programmingLanguage": ["Vendor-specific"], "author": {"@type": "Organization", "name": "Softwel"}, "keywords": ["Android", "iOS", "Mobile app", "Vendor-specific", "Free to use", "Active", "Proprietary", "Field collection", "GNSS", "Mobile"], "license": "Proprietary", "sameAs": "https://aviyaantech.com.np/swmaps/", "downloadUrl": "https://aviyaantech.com.np/swmaps/"}</script>
 
 [:lucide-arrow-left: Back to Field collection & mobile](index.md){ .md-button }

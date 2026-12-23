@@ -20,8 +20,8 @@ tags:
 
 Free, lightweight desktop GIS for mapping and analyzing biodiversity and climate data, widely used in teaching.
 
-[:lucide-download: Get the software](https://www.diva-gis.org/){ .md-button .md-button--primary }
-[:lucide-book-open: Documentation](https://www.diva-gis.org/documentation){ .md-button }
+[:lucide-download: Get the software](https://diva-gis.org/){ .md-button .md-button--primary }
+[:lucide-book-open: Documentation](https://diva-gis.org/){ .md-button }
 
 ## At a glance
 
@@ -44,6 +44,6 @@ Free, lightweight desktop GIS for mapping and analyzing biodiversity and climate
 - [QGIS](../desktop-gis/qgis.md)
 - [GeoDa](../spatial-analysis/geoda.md)
 
-<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "DIVA-GIS", "description": "Free, lightweight desktop GIS for mapping and analyzing biodiversity and climate data, widely used in teaching.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/desktop-gis/diva-gis/", "applicationCategory": "Desktop GIS & map viewers", "operatingSystem": "Windows", "programmingLanguage": ["Java"], "author": {"@type": "Organization", "name": "DIVA-GIS"}, "keywords": ["Windows", "GUI", "Java", "Free to use", "Legacy", "Proprietary", "Vector", "Raster", "Ecology", "Species distribution", "Education"], "license": "Free to use (see site)", "sameAs": "https://www.diva-gis.org/documentation", "downloadUrl": "https://www.diva-gis.org/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "DIVA-GIS", "description": "Free, lightweight desktop GIS for mapping and analyzing biodiversity and climate data, widely used in teaching.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/desktop-gis/diva-gis/", "applicationCategory": "Desktop GIS & map viewers", "operatingSystem": "Windows", "programmingLanguage": ["Java"], "author": {"@type": "Organization", "name": "DIVA-GIS"}, "keywords": ["Windows", "GUI", "Java", "Free to use", "Legacy", "Proprietary", "Vector", "Raster", "Ecology", "Species distribution", "Education"], "license": "Free to use (see site)", "sameAs": "https://diva-gis.org/", "downloadUrl": "https://diva-gis.org/"}</script>
 
 [:lucide-arrow-left: Back to Desktop GIS & map viewers](index.md){ .md-button }
