@@ -40,7 +40,7 @@
   cost: Freemium
   status: Active
   access: https://felt.com/
-  docs: https://learn.felt.com/
+  docs: https://help.felt.com/
   tags: [Proprietary, Web mapping, Cartography, Visualization]
   related: [tippecanoe, carto]
 - id: foursquare-studio

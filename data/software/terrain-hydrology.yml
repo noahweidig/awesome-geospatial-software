@@ -104,8 +104,8 @@
   license: GPL-3.0
   cost: Open source
   status: Active
-  access: https://www.seis.bristol.ac.uk/~iwhm/lisflood-fp/
-  docs: https://www.seis.bristol.ac.uk/~iwhm/lisflood-fp/
+  access: https://www.bristol.ac.uk/geography/research/hydrology/models/lisflood/
+  docs: https://www.bristol.ac.uk/geography/research/hydrology/models/lisflood/
   tags: [GPL, Flood, Hydrology, Hazards]
   caveat: The current release is distributed through the University of Bristol and Zenodo. Check the site for the license of the version you use.
   related: [hec-ras]

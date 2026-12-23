@@ -228,7 +228,6 @@
   status: Active
   access: https://rasdaman.org/
   docs: https://doc.rasdaman.org/
-  repo: https://github.com/rasdaman/rasdaman
   tags: [GPL, LGPL, Data cubes, Spatial database, OGC standards, OSGeo]
   related: [open-data-cube, tiledb]
 - id: tiledb

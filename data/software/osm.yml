@@ -164,9 +164,9 @@
   license: CC0-1.0 (code), CC-BY 4.0 (design)
   cost: Open source
   status: Active
-  access: https://github.com/openstreetmap/openstreetmap-carto
-  docs: https://github.com/openstreetmap/openstreetmap-carto/blob/master/INSTALL.md
+  access: https://github.com/openstreetmap-carto/openstreetmap-carto
+  docs: https://github.com/openstreetmap-carto/openstreetmap-carto/blob/master/INSTALL.md
   logo: none
-  repo: https://github.com/openstreetmap/openstreetmap-carto
+  repo: https://github.com/openstreetmap-carto/openstreetmap-carto
   tags: [Creative Commons, OpenStreetMap, Cartography, Styling]
   related: [mapnik, osm2pgsql]

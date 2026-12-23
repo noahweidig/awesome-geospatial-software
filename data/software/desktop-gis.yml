@@ -256,8 +256,8 @@
   license: Free to use (see site)
   cost: Free to use
   status: Legacy
-  access: https://www.diva-gis.org/
-  docs: https://www.diva-gis.org/documentation
+  access: https://diva-gis.org/
+  docs: https://diva-gis.org/
   tags: [Proprietary, Vector, Raster, Ecology, Species distribution, Education]
   caveat: The site lists version 7.5 from 2012. Prefer QGIS or R for new work.
   related: [qgis, geoda]
