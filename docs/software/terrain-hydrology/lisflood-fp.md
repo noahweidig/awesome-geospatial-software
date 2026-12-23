@@ -19,8 +19,8 @@ tags:
 
 Raster-based two-dimensional flood inundation model from the University of Bristol for river and coastal flooding.
 
-[:lucide-download: Get the software](https://www.seis.bristol.ac.uk/~iwhm/lisflood-fp/){ .md-button .md-button--primary }
-[:lucide-book-open: Documentation](https://www.seis.bristol.ac.uk/~iwhm/lisflood-fp/){ .md-button }
+[:lucide-download: Get the software](https://www.bristol.ac.uk/geography/research/hydrology/models/lisflood/){ .md-button .md-button--primary }
+[:lucide-book-open: Documentation](https://www.bristol.ac.uk/geography/research/hydrology/models/lisflood/){ .md-button }
 
 ## At a glance
 
@@ -42,6 +42,6 @@ Raster-based two-dimensional flood inundation model from the University of Brist
 
 - [HEC-RAS](../terrain-hydrology/hec-ras.md)
 
-<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "LISFLOOD-FP", "description": "Raster-based two-dimensional flood inundation model from the University of Bristol for river and coastal flooding.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/terrain-hydrology/lisflood-fp/", "applicationCategory": "Terrain, hydrology & hazards", "operatingSystem": "Windows, Linux", "programmingLanguage": ["C++"], "author": {"@type": "Organization", "name": "University of Bristol"}, "keywords": ["Windows", "Linux", "Command line", "C++", "Open source", "Active", "GPL", "Flood", "Hydrology", "Hazards"], "license": "GPL-3.0", "sameAs": "https://www.seis.bristol.ac.uk/~iwhm/lisflood-fp/", "downloadUrl": "https://www.seis.bristol.ac.uk/~iwhm/lisflood-fp/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "LISFLOOD-FP", "description": "Raster-based two-dimensional flood inundation model from the University of Bristol for river and coastal flooding.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/terrain-hydrology/lisflood-fp/", "applicationCategory": "Terrain, hydrology & hazards", "operatingSystem": "Windows, Linux", "programmingLanguage": ["C++"], "author": {"@type": "Organization", "name": "University of Bristol"}, "keywords": ["Windows", "Linux", "Command line", "C++", "Open source", "Active", "GPL", "Flood", "Hydrology", "Hazards"], "license": "GPL-3.0", "sameAs": "https://www.bristol.ac.uk/geography/research/hydrology/models/lisflood/", "downloadUrl": "https://www.bristol.ac.uk/geography/research/hydrology/models/lisflood/"}</script>
 
 [:lucide-arrow-left: Back to Terrain, hydrology & hazards](index.md){ .md-button }

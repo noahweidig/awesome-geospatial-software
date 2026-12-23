@@ -24,7 +24,6 @@ Array database for multi-dimensional rasters and datacubes with a query language
 
 [:lucide-download: Get the software](https://rasdaman.org/){ .md-button .md-button--primary }
 [:lucide-book-open: Documentation](https://doc.rasdaman.org/){ .md-button }
-[:lucide-code: Source code](https://github.com/rasdaman/rasdaman){ .md-button }
 
 ## At a glance
 
@@ -43,6 +42,6 @@ Array database for multi-dimensional rasters and datacubes with a query language
 - [Open Data Cube](../remote-sensing/open-data-cube.md)
 - [TileDB](../databases/tiledb.md)
 
-<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "rasdaman", "description": "Array database for multi-dimensional rasters and datacubes with a query language and OGC WCS and WCPS support.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/databases/rasdaman/", "applicationCategory": "Spatial databases & big data", "operatingSystem": "Linux, Server", "programmingLanguage": ["C++", "SQL"], "author": {"@type": "Organization", "name": "rasdaman"}, "keywords": ["Linux", "Server", "Service", "C++", "SQL", "Open source", "Active", "GPL", "LGPL", "Data cubes", "Spatial database", "OGC standards", "OSGeo"], "license": "GPL and LGPL (community edition)", "sameAs": "https://doc.rasdaman.org/", "downloadUrl": "https://rasdaman.org/", "image": "https://noahweidig.github.io/awesome-geospatial-software/assets/logos/rasdaman.png", "codeRepository": "https://github.com/rasdaman/rasdaman"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "rasdaman", "description": "Array database for multi-dimensional rasters and datacubes with a query language and OGC WCS and WCPS support.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/databases/rasdaman/", "applicationCategory": "Spatial databases & big data", "operatingSystem": "Linux, Server", "programmingLanguage": ["C++", "SQL"], "author": {"@type": "Organization", "name": "rasdaman"}, "keywords": ["Linux", "Server", "Service", "C++", "SQL", "Open source", "Active", "GPL", "LGPL", "Data cubes", "Spatial database", "OGC standards", "OSGeo"], "license": "GPL and LGPL (community edition)", "sameAs": "https://doc.rasdaman.org/", "downloadUrl": "https://rasdaman.org/", "image": "https://noahweidig.github.io/awesome-geospatial-software/assets/logos/rasdaman.png"}</script>
 
 [:lucide-arrow-left: Back to Spatial databases & big data](index.md){ .md-button }

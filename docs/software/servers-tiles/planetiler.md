@@ -21,7 +21,7 @@ tags:
 Java tool that generates vector tiles for the whole planet from OpenStreetMap and other sources in hours on a single machine.
 
 [:lucide-download: Get the software](https://github.com/onthegomap/planetiler){ .md-button .md-button--primary }
-[:lucide-book-open: Documentation](https://github.com/onthegomap/planetiler/blob/main/PLANETILER.md){ .md-button }
+[:lucide-book-open: Documentation](https://github.com/onthegomap/planetiler/blob/main/README.md){ .md-button }
 [:lucide-code: Source code](https://github.com/onthegomap/planetiler){ .md-button }
 
 ## At a glance
@@ -42,6 +42,6 @@ Java tool that generates vector tiles for the whole planet from OpenStreetMap an
 - [tippecanoe](../servers-tiles/tippecanoe.md)
 - [PMTiles](../servers-tiles/pmtiles.md)
 
-<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "Planetiler", "description": "Java tool that generates vector tiles for the whole planet from OpenStreetMap and other sources in hours on a single machine.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/servers-tiles/planetiler/", "applicationCategory": "Map servers, tiles & APIs", "operatingSystem": "Windows, macOS, Linux", "programmingLanguage": ["Java"], "author": {"@type": "Organization", "name": "Michael Barry"}, "keywords": ["Windows", "macOS", "Linux", "Command line", "Java", "Open source", "Active", "Apache-2.0", "Vector tiles", "OpenStreetMap", "Tiles"], "license": "Apache-2.0", "sameAs": "https://github.com/onthegomap/planetiler/blob/main/PLANETILER.md", "downloadUrl": "https://github.com/onthegomap/planetiler", "image": "https://noahweidig.github.io/awesome-geospatial-software/assets/logos/planetiler.png", "codeRepository": "https://github.com/onthegomap/planetiler"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "SoftwareApplication", "name": "Planetiler", "description": "Java tool that generates vector tiles for the whole planet from OpenStreetMap and other sources in hours on a single machine.", "url": "https://noahweidig.github.io/awesome-geospatial-software/software/servers-tiles/planetiler/", "applicationCategory": "Map servers, tiles & APIs", "operatingSystem": "Windows, macOS, Linux", "programmingLanguage": ["Java"], "author": {"@type": "Organization", "name": "Michael Barry"}, "keywords": ["Windows", "macOS", "Linux", "Command line", "Java", "Open source", "Active", "Apache-2.0", "Vector tiles", "OpenStreetMap", "Tiles"], "license": "Apache-2.0", "sameAs": "https://github.com/onthegomap/planetiler/blob/main/README.md", "downloadUrl": "https://github.com/onthegomap/planetiler", "image": "https://noahweidig.github.io/awesome-geospatial-software/assets/logos/planetiler.png", "codeRepository": "https://github.com/onthegomap/planetiler"}</script>
 
 [:lucide-arrow-left: Back to Map servers, tiles & APIs](index.md){ .md-button }

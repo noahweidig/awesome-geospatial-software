@@ -107,7 +107,7 @@
   status: Active
   access: https://five.epicollect.net/
   docs: https://docs.epicollect.net/
-  repo: https://github.com/ImperialCollegeLondon/epicollect5-server
+  repo: https://github.com/epicollect5/epicollect5-server
   tags: [Apache-2.0, Field collection, Mobile, Public health]
   related: [odk, kobotoolbox]
 - id: sw-maps
@@ -121,8 +121,8 @@
   license: Proprietary
   cost: Free to use
   status: Active
-  access: https://www.softwel.com.np/swmaps/
-  docs: https://www.softwel.com.np/swmaps/
+  access: https://aviyaantech.com.np/swmaps/
+  docs: https://aviyaantech.com.np/swmaps/
   tags: [Proprietary, Field collection, GNSS, Mobile]
   related: [qfield]
 - id: avenza-maps
@@ -137,7 +137,7 @@
   cost: Freemium
   status: Active
   access: https://www.avenza.com/avenza-maps/
-  docs: https://help.avenza.com/
+  docs: https://support.avenzamaps.com/
   logo: none
   tags: [Proprietary, Offline maps, Mobile, Print maps]
   related: [qfield]

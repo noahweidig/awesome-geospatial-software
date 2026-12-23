@@ -140,7 +140,7 @@
   status: Active
   access: https://cran.r-project.org/package=blockCV
   docs: https://cran.r-project.org/package=blockCV
-  repo: https://github.com/rspatial/blockCV
+  repo: https://github.com/rvalavi/blockCV
   tags: [GPL, Machine learning, Spatial statistics, Species distribution]
   related: [cast-r, mlr3spatial]
 - id: mlr3spatial

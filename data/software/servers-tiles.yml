@@ -224,7 +224,7 @@
   cost: Open source
   status: Active
   access: https://github.com/onthegomap/planetiler
-  docs: https://github.com/onthegomap/planetiler/blob/main/PLANETILER.md
+  docs: https://github.com/onthegomap/planetiler/blob/main/README.md
   logo: github:onthegomap
   repo: https://github.com/onthegomap/planetiler
   tags: [Apache-2.0, Vector tiles, OpenStreetMap, Tiles]
